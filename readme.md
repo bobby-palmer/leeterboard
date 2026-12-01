@@ -32,11 +32,11 @@ You score is calculated as:
 | Nikhil Patel | 76 | 192 | 27 | 814 | - |
 | Aaron Rahman | 59 | 162 | 41 | 791 | - |
 | Aarin Salot | 89 | 182 | 14 | 719 | - |
+| Gjonpjer Kola | 139 | 137 | 10 | 610 | $\color{green}{+15}$ |
 | Nikhil Goli | 49 | 120 | 32 | 601 | - |
-| Gjonpjer Kola | 139 | 132 | 10 | 595 | $\color{green}{+9}$ |
 | Aiden Mizhen | 61 | 126 | 15 | 529 | - |
 | Rick Peng | 58 | 120 | 13 | 496 | - |
-| Krish Kapoor | 43 | 102 | 10 | 409 | - |
+| Krish Kapoor | 43 | 103 | 10 | 412 | $\color{green}{+3}$ |
 | Batu Engin | 59 | 79 | 2 | 308 | - |
 | Taylor Martin | 31 | 38 | 5 | 175 | - |
 | Nico FB | 19 | 29 | 6 | 142 | - |
