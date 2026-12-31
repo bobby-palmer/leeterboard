@@ -38,7 +38,7 @@ You score is calculated as:
 | Rick Peng | 58 | 120 | 13 | 496 | - |
 | Krish Kapoor | 43 | 103 | 10 | 412 | - |
 | Batu Engin | 59 | 79 | 2 | 308 | - |
-| Omer Aydas | 13 | 74 | 8 | 283 | $\color{green}{+12}$ |
+| Omer Aydas | 13 | 75 | 8 | 286 | $\color{green}{+3}$ |
 | Taylor Martin | 31 | 38 | 5 | 175 | - |
 | Nico FB | 19 | 29 | 6 | 142 | - |
 | Jad Alaoui | 46 | 8 | 1 | 76 | - |
